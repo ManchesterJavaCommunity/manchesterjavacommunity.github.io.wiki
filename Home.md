@@ -1,4 +1,4 @@
-# Welcome to the manchesterjavacommunity.github.io wiki!
+# The Manchester Java Community Wiki
 
 ## Organisers
 
