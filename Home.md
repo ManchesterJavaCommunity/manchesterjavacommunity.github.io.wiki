@@ -2,7 +2,12 @@
 
 ## Organisers
 
-* @nickebbitt
+* Nick Ebbitt
+* Debbie Roycroft
+* Andy Dunmore
+* Alison McGreavy
+* Craig McDonald
+* Jon Bullock
 
 ## Domain
 
