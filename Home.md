@@ -1,5 +1,9 @@
 # Welcome to the manchesterjavacommunity.github.io wiki!
 
+## Organisers
+
+* @nickebbitt
+
 ## Domain
 
 ### Details
